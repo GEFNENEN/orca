@@ -140,6 +140,12 @@ export function primaryAgentCatalogEntries(): AgentCatalogEntry[] {
       homepageUrl: 'https://github.com/PrimeIntellect-ai/prime-agent'
     },
     {
+      id: 'mixin-agent',
+      label: translate('auto.lib.agent.catalog.mixin_agent_label', 'Mixin Agent'),
+      cmd: 'mixin-agent',
+      homepageUrl: 'https://github.com/GEFNENEN/mixin-agent'
+    },
+    {
       id: 'gemini',
       label: translate('auto.lib.agent.catalog.12e6baa4f7', 'Gemini'),
       cmd: 'gemini',

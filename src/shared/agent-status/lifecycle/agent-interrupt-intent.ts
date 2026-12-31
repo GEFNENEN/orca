@@ -37,6 +37,7 @@ const ESCAPE_ALSO_NAVIGATES_AGENT_TYPES: ReadonlySet<AgentType> = new Set([
   'omp',
   'pi',
   'prime-agent',
+  'mixin-agent',
   'trae'
 ])
 

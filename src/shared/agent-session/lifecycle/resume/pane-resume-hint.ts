@@ -10,7 +10,13 @@ import {
 } from '../agent-session-resume'
 
 // Why excluded: these resume from a file path or profile a hint never carries.
-const PATH_RESUMED_AGENTS: ReadonlySet<string> = new Set(['pi', 'prime-agent', 'omp', 'hermes'])
+const PATH_RESUMED_AGENTS: ReadonlySet<string> = new Set([
+  'pi',
+  'prime-agent',
+  'mixin-agent',
+  'omp',
+  'hermes'
+])
 
 // Every resumable agent's id fits: uuids, ses_/session_ prefixes, dated ids.
 const HINT_SESSION_ID = /^[A-Za-z0-9][A-Za-z0-9._:-]{0,511}$/

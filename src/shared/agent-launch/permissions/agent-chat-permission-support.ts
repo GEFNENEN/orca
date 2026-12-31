@@ -39,6 +39,7 @@ export const NATIVE_CHAT_AGENTS = [
   'opencode',
   'opencode2',
   'omp',
+  'mixin-agent',
   'copilot',
   'cursor',
   'kimi',
@@ -84,6 +85,8 @@ const AGENT_CHAT_PERMISSION_MODES_BY_AGENT: Record<
   droid: ASK_WHEN_NEEDED_CHAT_PERMISSION_MODES,
   // Pi asks no approvals, so its chats run with every tool it has, as its terminal does.
   pi: null,
+  // Mixin Agent, built on Prime Agent, asks no tool approvals: chats run with every tool it has.
+  'mixin-agent': null,
   // AGY offers native Accept edits and Auto modes; full access is a launch flag.
   antigravity: CLAUDE_CHAT_PERMISSION_MODES,
   hermes: EDIT_ACCEPTING_CHAT_PERMISSION_MODES,

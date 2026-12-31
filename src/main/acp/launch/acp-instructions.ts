@@ -266,6 +266,14 @@ export const deliverCodeBuddyInstructions = givenEachStart(async ({ text, cwd })
   return {}
 })
 
+// Mixin Agent rebuilds its system prompt from the folder's AGENTS.md at every start. Its
+// --append-system-prompt takes inline text only, which a grown bot preamble would push past
+// Windows' command-line limit.
+export const deliverMixinAgentInstructions = givenEachStart(async ({ text, cwd }) => {
+  await writeFolderContextFile(cwd, 'AGENTS.md', 'Mixin Agent', text)
+  return {}
+})
+
 // Copilot rebuilds them at every start from its instruction sources, so each launch passes the folder.
 // Only an instructions file applies at once: an AGENTS.md there counts as nested and loads on demand.
 export const deliverCopilotInstructions = givenEachStart(async ({ text, folder, env }) => {

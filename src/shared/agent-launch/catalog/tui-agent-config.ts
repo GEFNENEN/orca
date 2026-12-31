@@ -166,6 +166,14 @@ const TUI_AGENT_CONFIG_SOURCE: Record<TuiAgent, TuiAgentConfigSource> = {
     // Prime Agent embeds Pi’s CSI-u reader.
     windowsShiftEnterEncoding: 'csi-u'
   },
+  'mixin-agent': {
+    detectCmd: 'mixin-agent',
+    promptInjectionMode: 'argv',
+    // -- forces all later arguments to be messages instead of Mixin Agent subcommands/flags.
+    argvPromptSeparator: '--',
+    // Mixin Agent, built on Prime Agent, embeds Pi’s CSI-u reader.
+    windowsShiftEnterEncoding: 'csi-u'
+  },
   qoder: {
     detectCmd: 'qodercli',
     // The documented `qoder` dispatcher still launches the legacy CLI binary.

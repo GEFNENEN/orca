@@ -28,6 +28,7 @@ const HEADLESS_ONE_SHOT_MATCHERS: Partial<
   codebuddy: isCodebuddyNonInteractiveCommand,
   trae: isPrintModeHeadlessOneShotCommand,
   'prime-agent': isPrimeAgentHeadlessOneShotCommand,
+  'mixin-agent': isPrimeAgentHeadlessOneShotCommand,
   'minimax-code': isMiniMaxCodeNonInteractiveCommand,
   ante: isAnteHeadlessOneShotCommand,
   muse: isMuseHeadlessOneShotCommand,

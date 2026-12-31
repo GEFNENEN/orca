@@ -141,6 +141,12 @@ const NATIVE_CHAT_AGENT_PROFILES: Record<NativeChatAgent, NativeChatAgentProfile
   kilo: null,
   'mimo-code': null,
   'minimax-code': null,
+  // Mixin Agent, built on Prime Agent, expands only `/skill:<name>`; a bare `/<name>` reaches the model.
+  'mixin-agent': {
+    skillPrefix: '/',
+    skillSourceOwner: 'mixin-agent',
+    skillNamePrefix: 'skill:'
+  },
   // OMP expands `/skill:<name>` from its own roots, `.agents/skills`, and project folders of
   // Claude, Codex, and OpenCode; once a session reports commands, that list stays authoritative.
   omp: {

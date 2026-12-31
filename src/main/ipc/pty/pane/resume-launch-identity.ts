@@ -48,7 +48,10 @@ export function seedResumeLaunchIdentity(args: {
     return
   }
   // Pi-family resumes require transcript paths, not session IDs alone.
-  if ((agent === 'pi' || agent === 'prime-agent') && !providerSession.transcriptPath) {
+  if (
+    (agent === 'pi' || agent === 'prime-agent' || agent === 'mixin-agent') &&
+    !providerSession.transcriptPath
+  ) {
     return
   }
   agentHookServer.recordLaunchResumeIdentity({

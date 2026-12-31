@@ -1,4 +1,5 @@
 import { DSH_LAUNCH_OPTION_CATALOG } from './catalog-providers/agent-session-option-catalog-dsh'
+import { MIXIN_AGENT_LAUNCH_OPTION_CATALOG } from './catalog-providers/agent-session-option-catalog-mixin-agent'
 import {
   OPENCODE_LAUNCH_OPTION_CATALOG,
   OPENCODE2_LAUNCH_OPTION_CATALOG
@@ -111,5 +112,7 @@ export function getAgentSessionOptionLaunchCatalog(
           ? PI_LAUNCH_OPTION_CATALOG
           : agent === 'dsh'
             ? DSH_LAUNCH_OPTION_CATALOG
-            : getAgentSessionOptionCatalog(agent)
+            : agent === 'mixin-agent'
+              ? MIXIN_AGENT_LAUNCH_OPTION_CATALOG
+              : getAgentSessionOptionCatalog(agent)
 }

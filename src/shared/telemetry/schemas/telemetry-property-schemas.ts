@@ -23,6 +23,7 @@ export const AGENT_KIND_VALUES = [
   'pi',
   'omp',
   'prime-agent',
+  'mixin-agent',
   'qoder',
   'qoder-cn',
   'gemini',

@@ -96,6 +96,11 @@ const HOME_SKILL_ENV_OVERRIDES: Readonly<
     variable: 'PRIME_AGENT_CODING_AGENT_DIR',
     subSegments: ['skills'],
     expandsHome: true
+  },
+  'mixin-agent': {
+    variable: 'PRIME_AGENT_CODING_AGENT_DIR',
+    subSegments: ['skills'],
+    expandsHome: true
   }
 }
 

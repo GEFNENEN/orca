@@ -61,6 +61,7 @@ import { DEVIN_LAUNCH_SPEC } from '../devin/devin-acp-launch-spec'
 import { CODEBUDDY_LAUNCH_SPEC } from '../codebuddy/codebuddy-acp-launch-spec'
 import { DSH_LAUNCH_SPEC } from '../dsh/dsh-acp-launch-spec'
 import { QODER_CN_LAUNCH_SPEC } from '../qoder-cn/qoder-cn-acp-launch-spec'
+import { MIXIN_AGENT_LAUNCH_SPEC } from '../mixin-agent/mixin-agent-acp-launch-spec'
 import type { AcpLaunchSpec } from '../acp/launch/acp-launch-contract'
 import { customAcpLaunchSpecFor } from '../acp/launch/custom-acp-launch-registry'
 import {
@@ -225,6 +226,7 @@ export const ACP_LAUNCH_SPECS: readonly AcpLaunchSpec[] = [
   OPENCODE_LAUNCH_SPEC,
   OPENCODE2_LAUNCH_SPEC,
   OMP_LAUNCH_SPEC,
+  MIXIN_AGENT_LAUNCH_SPEC,
   ANTIGRAVITY_LAUNCH_SPEC,
   COPILOT_LAUNCH_SPEC,
   KIMI_LAUNCH_SPEC,

@@ -42,6 +42,7 @@ const EMITTED_DISPLAY_LABEL_AGENTS = [
   'mimo-code',
   'minimax-code',
   'prime-agent',
+  'mixin-agent',
   'command-code',
   'copilot'
 ] as const satisfies readonly TerminalAgent[]

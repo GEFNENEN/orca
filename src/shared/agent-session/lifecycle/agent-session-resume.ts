@@ -27,6 +27,7 @@ export const RESUMABLE_TUI_AGENTS = [
   'devin',
   'omp',
   'prime-agent',
+  'mixin-agent',
   'copilot',
   'cursor',
   'kimi',

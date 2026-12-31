@@ -44,6 +44,7 @@ export const TUI_AGENT_AUTO_PICK_ORDER = [
   'qoder-cn',
   'zcode',
   'prime-agent',
+  'mixin-agent',
   'gemini',
   'aider',
   'goose',

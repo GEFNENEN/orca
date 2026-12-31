@@ -22,6 +22,7 @@ export const TUI_AGENT_DISPLAY_NAMES: Record<TuiAgent, string> = {
   pi: 'Pi',
   omp: 'OMP',
   'prime-agent': 'Prime Agent',
+  'mixin-agent': 'Mixin Agent',
   qoder: 'Qoder CLI',
   'qoder-cn': 'Qoder CLI China',
   gemini: 'Gemini',

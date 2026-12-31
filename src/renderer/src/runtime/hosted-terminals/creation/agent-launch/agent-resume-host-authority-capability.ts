@@ -39,6 +39,7 @@ const RESUME_HOST_AUTHORITY_CAPABILITY_BY_AGENT = {
   devin: undefined,
   // Prime-agent hooks and enum shipped together (a1f61ef); no host publishes its session without accepting it.
   'prime-agent': undefined,
+  'mixin-agent': undefined,
   // Ungated to match how main shipped copilot resume; gating it is its own change.
   copilot: undefined,
   muse: AGENT_SESSION_MUSE_RESUME_RUNTIME_CAPABILITY,
